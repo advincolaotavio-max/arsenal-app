@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Arsenal — transforme qualquer argumento em três respostas estratégicas." />
+  <title>Arsenal — Nunca fique sem resposta</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow glow-one"></div>
+  <div class="bg-glow glow-two"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">A</div>
+      <div>
+        <strong>ARSENAL</strong>
+        <span>respostas estratégicas</span>
+      </div>
+    </div>
+    <div class="status"><span></span> IA online</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">⚔️ SEU ARGUMENTO. TRÊS RESPOSTAS.</div>
+      <h1>Nunca fique<br /><em>sem resposta.</em></h1>
+      <p class="subtitle">
+        Cole o argumento que usaram contra você e receba três formas inteligentes
+        de responder em segundos.
+      </p>
+
+      <section class="composer">
+        <label for="argument">Qual argumento usaram contra você?</label>
+        <textarea id="argument" maxlength="4000"
+          placeholder="Ex.: “Você está errado porque todo mundo pensa diferente de você...”"></textarea>
+        <div class="composer-bottom">
+          <span id="counter">0 / 4000</span>
+          <button id="generate" class="primary-btn">
+            <span>⚡</span> GERAR RESPOSTAS
+          </button>
+        </div>
+      </section>
+
+      <div id="error" class="error hidden"></div>
+
+      <section id="results" class="results hidden">
+        <div class="results-heading">
+          <div>
+            <span class="eyebrow">SEU ARSENAL</span>
+            <h2>Escolha sua resposta.</h2>
+          </div>
+          <button id="newArgument" class="ghost-btn">↻ Novo argumento</button>
+        </div>
+
+        <div class="cards">
+          <article class="card rational">
+            <div class="card-head">
+              <div class="icon">🧠</div>
+              <div>
+                <span>01 · LÓGICA</span>
+                <h3>Racional</h3>
+              </div>
+            </div>
+            <p id="rationalText"></p>
+            <button class="copy-btn" data-copy="rationalText">Copiar resposta</button>
+          </article>
+
+          <article class="card direct">
+            <div class="card-head">
+              <div class="icon">🎯</div>
+              <div>
+                <span>02 · PRECISÃO</span>
+                <h3>Direta</h3>
+              </div>
+            </div>
+            <p id="directText"></p>
+            <button class="copy-btn" data-copy="directText">Copiar resposta</button>
+          </article>
+
+          <article class="card sarcastic">
+            <div class="card-head">
+              <div class="icon">😏</div>
+              <div>
+                <span>03 · IRONIA</span>
+                <h3>Debochada</h3>
+              </div>
+            </div>
+            <p id="sarcasticText"></p>
+            <button class="copy-btn" data-copy="sarcasticText">Copiar resposta</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="how">
+        <div><span>01</span><strong>Cole</strong><p>O argumento que recebeu.</p></div>
+        <div><span>02</span><strong>Gere</strong><p>A IA cria três abordagens.</p></div>
+        <div><span>03</span><strong>Escolha</strong><p>Copie a que combina com você.</p></div>
+      </section>
+    </section>
+  </main>
+
+  <footer>ARSENAL · Feito para responder melhor, não para discutir mais.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
